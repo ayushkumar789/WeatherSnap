@@ -1,0 +1,2 @@
+-keep class com.weathersnap.app.domain.model.** { *; }
+-keep class com.weathersnap.app.data.remote.dto.** { *; }
